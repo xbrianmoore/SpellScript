@@ -1,0 +1,7 @@
+# Ignore compiled classes and ANTLR outputs
+*.class
+*.interp
+*.tokens
+
+# Ignore ANTLR generated directory
+grammar/.antlr/

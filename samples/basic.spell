@@ -1,0 +1,11 @@
+// test basic arithmetic and strings
+brew x = 10;
+brew y = 20;
+speak x + y;
+speak "hello" + " " + "world";
+
+// test booleans
+brew flag = truth;
+divine (flag) {
+    speak "flag is true";
+}

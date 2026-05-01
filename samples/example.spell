@@ -1,0 +1,17 @@
+brew power = 42;
+
+cast amplify(n) {
+    reveal n * 2;
+}
+
+divine (power > 10) {
+    speak "The spell is mighty!";
+} otherwise {
+    speak "The spell is weak.";
+}
+
+brew i = 0;
+chant (i < 5) {
+    speak amplify(i);
+    brew i = i + 1;
+}
